@@ -12,7 +12,7 @@
         </property>
 
         <property name="hibernate.connection.url">
-            jdbc:mysql://localhost:3306/au
+            jdbc:mysql://localhost:3306/hibernate_db_login
         </property>
 
         <property name="hibernate.connection.username">
@@ -20,7 +20,7 @@
         </property>
 
         <property name="hibernate.connection.password">
-            admin
+            root
         </property>
 
         <property name="hibernate.hbm2ddl.auto">
